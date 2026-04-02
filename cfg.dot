@@ -1,0 +1,7 @@
+digraph CFG {
+  node [shape=box, fontname="Consolas"];
+  subgraph cluster_main {
+    label="main";
+    main_B0 [label="x = 3\lx = x add 1\l"];
+  }
+}

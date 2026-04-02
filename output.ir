@@ -1,0 +1,8 @@
+function main()V
+x = 3
+
+x = x add 1
+
+
+end function
+
